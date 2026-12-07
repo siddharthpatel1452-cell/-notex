@@ -1,0 +1,304 @@
+
+.app {
+  min-height: 100vh;
+  background: #f5f6fb;
+  color: #20243a;
+}
+
+.navbar {
+  height: 75px;
+  padding: 0 8%;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: 800;
+  color: #242746;
+}
+
+.logo span {
+  color: #7064e8;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #666b80;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: #7064e8;
+}
+
+.user-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  background: #7064e8;
+  color: white;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-weight: bold;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 40px 25px;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(120deg, #7064e8, #9b8df7);
+  color: white;
+  padding: 45px;
+  border-radius: 20px;
+  margin-bottom: 35px;
+}
+
+.subtitle {
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+.hero h1 {
+  font-size: 36px;
+  margin: 15px 0;
+}
+
+.hero-text {
+  color: #e9e5ff;
+  max-width: 450px;
+}
+
+.hero-icon {
+  font-size: 75px;
+}
+
+.create-section,
+.notes-section {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  margin-bottom: 30px;
+}
+
+h2 {
+  margin-top: 0;
+}
+
+.note-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.note-form input,
+.note-form textarea,
+.note-form select,
+.search-input {
+  padding: 13px;
+  border: 1px solid #e1e3ed;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  background: white;
+}
+
+.note-form input:focus,
+.note-form textarea:focus,
+.note-form select:focus,
+.search-input:focus {
+  border-color: #7064e8;
+}
+
+.note-form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.add-btn {
+  background: #7064e8;
+  color: white;
+  padding: 13px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.add-btn:hover {
+  background: #594bd1;
+}
+
+.notes-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.notes-heading p {
+  color: #85899b;
+}
+
+.search-input {
+  max-width: 250px;
+  width: 100%;
+}
+
+.notes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.note-card {
+  background: #fafaff;
+  border: 1px solid #e9e8f5;
+  border-radius: 12px;
+  padding: 20px;
+  transition: 0.2s;
+}
+
+.note-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(50, 40, 100, 0.08);
+}
+
+.note-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.note-card h3 {
+  margin: 0;
+  font-size: 18px;
+  overflow-wrap: anywhere;
+}
+
+.note-card p {
+  color: #73778a;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.delete-btn {
+  background: #ffe8e8;
+  color: #df4545;
+  border: none;
+  border-radius: 6px;
+  width: 30px;
+  height: 30px;
+  font-size: 23px;
+  cursor: pointer;
+}
+
+.note-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 20px;
+  font-size: 12px;
+  color: #7064e8;
+}
+
+.empty-message {
+  text-align: center;
+  color: #85899b;
+  padding: 25px;
+}
+
+footer {
+  text-align: center;
+  color: #85899b;
+  padding: 20px;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 0 20px;
+  }
+
+  .nav-links {
+    gap: 12px;
+  }
+
+  .user-profile span {
+    display: none;
+  }
+
+  .hero {
+    padding: 25px;
+  }
+
+  .hero h1 {
+    font-size: 27px;
+  }
+
+  .hero-icon {
+    font-size: 45px;
+  }
+
+  .notes-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .nav-links {
+    display: none;
+  }
+
+  .container {
+    padding: 20px 12px;
+  }
+
+  .hero {
+    padding: 20px;
+  }
+
+  .hero-icon {
+    display: none;
+  }
+
+  .create-section,
+  .notes-section {
+    padding: 20px;
+  }
+
+  .notes-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .notes-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .search-input {
+    max-width: 100%;
+  }
+}
