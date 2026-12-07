@@ -4,7 +4,7 @@ import Navbar from "./components/Navbar";
 import NoteCard from "./components/NoteCard";
 import "./App.css";
 
-const API_URL = "http://localhost:5000/api/notes";
+const API_URL = "https://notex-backend-sfya.onrender.com/api/notes";
 
 function App() {
   const [notes, setNotes] = useState([]);
